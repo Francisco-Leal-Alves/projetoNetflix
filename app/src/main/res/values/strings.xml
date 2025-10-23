@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">My Application</string>
+    <string name="s_ries">Séries</string>
+    <string name="minha_lista">Minha Lista</string>
+    <string name="filmes">Filmes</string>
+    <string name="empolgante">Empolgante</string>
+    <string name="cultura_internacional">Cultura Internacional</string>
+    <string name="m_sica">Música</string>
+    <string name="minha_listabtn">Minha Lista</string>
+    <string name="assistir">Assistir</string>
+    <string name="detalhes">Detalhes</string>
+    <string name="lan_amento">Lançamento</string>
 </resources>
